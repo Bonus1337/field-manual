@@ -141,7 +141,7 @@ I organize it like this:
 Tools to click:
 
 - whatsmyname.app
-- usersearch.org
+- [UserSearch.com](https://usersearch.com/)
 
 My rules:
 
@@ -302,7 +302,7 @@ So I always write down:
 **People search (username/email/leaks):**
 
 - whatsmyname.app
-- usersearch.org
+- [UserSearch.com](https://usersearch.com/)
 - Epieos
 - GHunt
 - Hunter.io
