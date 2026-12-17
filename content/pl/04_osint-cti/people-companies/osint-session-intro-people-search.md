@@ -141,7 +141,7 @@ Ja to sobie układam tak:
 Narzędzia do klikania:
 
 - whatsmyname.app
-- usersearch.org
+- [UserSearch.com](https://usersearch.com/)
 
 Moje zasady:
 
@@ -302,7 +302,7 @@ Dlatego zapisuję sobie:
 **People search (nick/email/leaks):**
 
 - whatsmyname.app
-- usersearch.org
+- [UserSearch.com](https://usersearch.com/)
 - Epieos
 - GHunt
 - Hunter.io
